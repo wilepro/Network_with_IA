@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "eve-network": {
+      "command": "/Users/johnmcgovern/.aivenv/bin/python3",
+      "args": [
+        "/Users/johnmcgovern/server.py"
+      ]
+    }
+  }
+}
